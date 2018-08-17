@@ -1,6 +1,6 @@
 # Table of Contents
 * [[Home]]
-* [[Code Copyright]]
+* [[Code Copyright Header]]
 * [[MVP]]
 * [[AWS Credits]]
 * **Components**
